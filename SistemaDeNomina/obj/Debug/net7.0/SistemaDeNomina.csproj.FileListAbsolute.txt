@@ -1,0 +1,14 @@
+C:\Users\USUARIO\Desktop\ProgramacionEstructurada\Practicas CSHARP\SEMANA11092025\SistemaDeNomina\SistemaDeNomina\obj\Debug\net7.0\SistemaDeNomina.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\USUARIO\Desktop\ProgramacionEstructurada\Practicas CSHARP\SEMANA11092025\SistemaDeNomina\SistemaDeNomina\obj\Debug\net7.0\SistemaDeNomina.AssemblyInfoInputs.cache
+C:\Users\USUARIO\Desktop\ProgramacionEstructurada\Practicas CSHARP\SEMANA11092025\SistemaDeNomina\SistemaDeNomina\obj\Debug\net7.0\SistemaDeNomina.AssemblyInfo.cs
+C:\Users\USUARIO\Desktop\ProgramacionEstructurada\Practicas CSHARP\SEMANA11092025\SistemaDeNomina\SistemaDeNomina\obj\Debug\net7.0\SistemaDeNomina.csproj.CoreCompileInputs.cache
+C:\Users\USUARIO\Desktop\ProgramacionEstructurada\Practicas CSHARP\SEMANA11092025\SistemaDeNomina\SistemaDeNomina\bin\Debug\net7.0\SistemaDeNomina.exe
+C:\Users\USUARIO\Desktop\ProgramacionEstructurada\Practicas CSHARP\SEMANA11092025\SistemaDeNomina\SistemaDeNomina\bin\Debug\net7.0\SistemaDeNomina.deps.json
+C:\Users\USUARIO\Desktop\ProgramacionEstructurada\Practicas CSHARP\SEMANA11092025\SistemaDeNomina\SistemaDeNomina\bin\Debug\net7.0\SistemaDeNomina.runtimeconfig.json
+C:\Users\USUARIO\Desktop\ProgramacionEstructurada\Practicas CSHARP\SEMANA11092025\SistemaDeNomina\SistemaDeNomina\bin\Debug\net7.0\SistemaDeNomina.dll
+C:\Users\USUARIO\Desktop\ProgramacionEstructurada\Practicas CSHARP\SEMANA11092025\SistemaDeNomina\SistemaDeNomina\bin\Debug\net7.0\SistemaDeNomina.pdb
+C:\Users\USUARIO\Desktop\ProgramacionEstructurada\Practicas CSHARP\SEMANA11092025\SistemaDeNomina\SistemaDeNomina\obj\Debug\net7.0\SistemaDeNomina.dll
+C:\Users\USUARIO\Desktop\ProgramacionEstructurada\Practicas CSHARP\SEMANA11092025\SistemaDeNomina\SistemaDeNomina\obj\Debug\net7.0\refint\SistemaDeNomina.dll
+C:\Users\USUARIO\Desktop\ProgramacionEstructurada\Practicas CSHARP\SEMANA11092025\SistemaDeNomina\SistemaDeNomina\obj\Debug\net7.0\SistemaDeNomina.pdb
+C:\Users\USUARIO\Desktop\ProgramacionEstructurada\Practicas CSHARP\SEMANA11092025\SistemaDeNomina\SistemaDeNomina\obj\Debug\net7.0\SistemaDeNomina.genruntimeconfig.cache
+C:\Users\USUARIO\Desktop\ProgramacionEstructurada\Practicas CSHARP\SEMANA11092025\SistemaDeNomina\SistemaDeNomina\obj\Debug\net7.0\ref\SistemaDeNomina.dll

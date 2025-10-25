@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v7.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v7.0": {
+      "SistemaDeNomina/1.0.0": {
+        "runtime": {
+          "SistemaDeNomina.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "SistemaDeNomina/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}
